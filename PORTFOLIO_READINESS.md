@@ -8,7 +8,7 @@ Prepared for Datshin Abinanth Raj, 19 December 2026.
 - Original archive: 26/26 tests passed in an isolated extraction.
 - Portfolio edition: 30/30 tests passed with Node 24, including four authorization tests.
 - Synthetic portfolio fixture: two orders checked, zero invoice mismatches.
-- npm test fixed; CI workflow configured for Node 22 and 24, not yet executed on GitHub.
+- npm test fixed; the CI workflow passed 30/30 on Node 22 and 24 in its [first hosted run](https://github.com/DatshinAbinanthRaj/ShopLedger/actions/runs/50515740941).
 - The standalone SVG was parsed as XML; the workshop diagram is retained as historical documentation.
 - No new third-party dependencies introduced.
 - Original database, shop contact details and embedded admin credential are not included in the portfolio working copy.
@@ -29,6 +29,8 @@ Prepared for Datshin Abinanth Raj, 19 December 2026.
 
 ## Publication status
 
-Upstream repository is public; the connected account has read but not push permissions there. No installed fork was found and the terminal is not authenticated for GitHub. The manifest declares ISC, but a standalone LICENSE at upstream's standard path was not found. Confirm license text/permission and create or connect a fork before publication.
+Published on 19 December 2026 as the fork [DatshinAbinanthRaj/ShopLedger](https://github.com/DatshinAbinanthRaj/ShopLedger), branch `feature/workshop-ticket-fixes`. The fork's `main` branch is unmodified upstream code and data. The manifest declares ISC; upstream has no standalone LICENSE file, and its repository description invites participants to fork it.
 
-No repository, pull request or external competition submission was created. Hosted CI and live HTTP integration tests for the portfolio changes have not been verified. This is a local, private portfolio candidate.
+The three ticket fixes and their tests were opened upstream as [draft pull request #588](https://github.com/JayanGupta/ShopLedger/pull/588) from the branch `workshop/ticket-fixes`. The portfolio-only changes (admin guard, loopback default, fictional data, CI workflow, documentation) are not part of that pull request. No external competition submission was created.
+
+Hosted CI passed. HTTP behaviour was smoke-tested locally (product list, invoice page, admin export refused without a key) but has no automated integration tests.

@@ -24,4 +24,4 @@ The portfolio edition adds local-only defaults, a header-based admin export guar
 5. Push to the fork, confirm CI passes, and open a draft pull request if the maintainer welcomes contributions.
 6. Do not claim that the original application is your own original project.
 
-This file is a draft, not a posted PR. The upstream issue identifiers were not verified, so no closing directives are included.
+This file is the original draft. The pull request was later opened as [draft #588](https://github.com/JayanGupta/ShopLedger/pull/588) with a shorter description covering the ticket fixes only. It references upstream issues #1, #2 and #3 without closing directives.

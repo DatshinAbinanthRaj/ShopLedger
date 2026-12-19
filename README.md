@@ -3,7 +3,7 @@
 A small Node.js/Express point-of-sale, inventory, customer-credit (Khata), and GST-invoicing application. This is a portfolio edition of the GeeksforGeeks × OpenAI Build with Codex exercise, not an original greenfield product.
 
 **Workshop participant:** Datshin Abinanth Raj  
-**Original codebase:** [JayanGupta/ShopLedger](https://github.com/JayanGupta/ShopLedger). Original contributors and package attribution are retained. The source manifest declares ISC; a standalone upstream LICENSE was not found at the checked path. Confirm redistribution terms with the maintainer before publishing.
+**Original codebase:** [JayanGupta/ShopLedger](https://github.com/JayanGupta/ShopLedger). Original contributors and package attribution are retained. The source manifest declares ISC; upstream has no standalone LICENSE file. This edition is published as a GitHub fork with upstream history and authorship intact.
 
 ## Demonstrated engineering work
 
@@ -27,7 +27,7 @@ npm start
 
 Open http://127.0.0.1:3000. Use the local demo only. Placing orders modifies the fictional database; keep a copy if you want to reset it. Do not supply real customer or financial data.
 
-Unit tests require no external packages: they use the built-in Node test and assertion modules. Run them with `npm test` or `node --test`. The workflow in `.github/workflows/test.yml` is configured to run unit tests on Node 22 and 24; a hosted CI run has not yet occurred.
+Unit tests require no external packages: they use the built-in Node test and assertion modules. Run them with `npm test` or `node --test`. The workflow in `.github/workflows/test.yml` runs the unit tests on Node 22 and 24 for every push and pull request.
 
 ## Layout
 
@@ -49,4 +49,4 @@ The tax tables are historical exercise configuration, not verified legal GST rat
 
 ## Attribution and workflow
 
-This is a derivative workshop contribution, prepared with Codex, not an original competition Build Challenge entry. Keep the workshop submission ZIP separate. Consult [PULL_REQUEST.md](PULL_REQUEST.md) for a draft upstream contribution description and publication guidance.
+This is a derivative workshop contribution, prepared with Codex, not an original competition Build Challenge entry. Keep the workshop submission ZIP separate. The three ticket fixes and their tests are offered upstream as [draft pull request #588](https://github.com/JayanGupta/ShopLedger/pull/588); the portfolio-only changes stay in this fork. [PULL_REQUEST.md](PULL_REQUEST.md) keeps the original draft description.
