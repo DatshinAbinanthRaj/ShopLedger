@@ -6,11 +6,11 @@ module.exports = {
   adminKey: process.env.SHOPLEDGER_ADMIN_KEY || '',
 
   shop: {
-    name: 'Corner Shop Kirana & Wholesale',
-    tagline: 'Est. 1998 • FMCG, Staples & Bulk Provisions',
-    address: '14 Market Road, Sadashiv Peth, Pune 411030',
-    phone: '+91 20 2447 8910',
-    gstin: '27AAAAA0000A1Z5',
+    name: 'Example Demo Shop',
+    tagline: 'Fictional retail demonstration',
+    address: 'Example location (not a real shop)',
+    phone: '',
+    gstin: 'DEMO - NOT VALID',
     stateCode: '27 (Maharashtra)'
   },
 
