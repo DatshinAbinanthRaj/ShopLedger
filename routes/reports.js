@@ -4,6 +4,7 @@ var store = require('../lib/store');
 var reports = require('../lib/reports');
 var pricing = require('../lib/pricing');
 var coupons = require('../lib/coupons');
+var adminAccess = require('../lib/admin-access');
 
 var router = express.Router();
 
@@ -59,7 +60,7 @@ router.post('/pricing/preview', function (req, res) {
 });
 
 router.get('/admin/export', function (req, res) {
-  if (req.query.key != config.adminKey) return res.sendStatus(403);
+  if (!adminAccess.isAuthorized(config.adminKey, req.get('Authorization'))) return res.sendStatus(403);
   res.json(store.read());
 });
 
